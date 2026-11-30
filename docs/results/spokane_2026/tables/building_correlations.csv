@@ -1,0 +1,55 @@
+fire,predictor,correlation,n
+Old Trails,nearest_distance,-0.24522443052959722,995
+Old Trails,count_30m,0.2806223441992815,995
+Old Trails,canopy_height_0_10,0.10968496883333893,995
+Old Trails,canopy_cover_0_10,0.13255662215498937,995
+Old Trails,canopy_base_height_0_10,0.005396085536866212,985
+Old Trails,ladder_fuel_density_0_10,0.19781241535441094,995
+Old Trails,understory_density_0_10,0.1871813096007955,995
+Old Trails,canopy_height_10_30,0.13116866401439947,995
+Old Trails,canopy_cover_10_30,0.09872163984918948,995
+Old Trails,canopy_base_height_10_30,0.043676130954716216,995
+Old Trails,ladder_fuel_density_10_30,0.14016819130845884,995
+Old Trails,understory_density_10_30,0.19308747895720177,995
+Old Trails,canopy_height_30_100,0.12825987543547748,995
+Old Trails,canopy_cover_30_100,0.07289690935319301,995
+Old Trails,canopy_base_height_30_100,0.05480926220762659,995
+Old Trails,ladder_fuel_density_30_100,0.06750014606200565,995
+Old Trails,understory_density_30_100,0.07392310647696188,995
+Old Trails,slope,-0.06547359848868323,995
+Autumn Lane,nearest_distance,-0.13829638891034188,415
+Autumn Lane,count_30m,0.09025459255509537,415
+Autumn Lane,canopy_height_0_10,0.2382275593916582,415
+Autumn Lane,canopy_cover_0_10,0.180136124703474,415
+Autumn Lane,canopy_base_height_0_10,0.15290597906447626,410
+Autumn Lane,ladder_fuel_density_0_10,0.03921275605080112,415
+Autumn Lane,understory_density_0_10,0.1272191167957434,415
+Autumn Lane,canopy_height_10_30,0.17738715944520553,415
+Autumn Lane,canopy_cover_10_30,0.1573361106515834,415
+Autumn Lane,canopy_base_height_10_30,0.21726984912428868,412
+Autumn Lane,ladder_fuel_density_10_30,-0.02118297070437557,415
+Autumn Lane,understory_density_10_30,0.06318509042000223,415
+Autumn Lane,canopy_height_30_100,0.2067765087881099,415
+Autumn Lane,canopy_cover_30_100,0.11351484588015887,415
+Autumn Lane,canopy_base_height_30_100,0.1621467403224064,415
+Autumn Lane,ladder_fuel_density_30_100,-0.027408499112089642,415
+Autumn Lane,understory_density_30_100,0.017463822443101365,415
+Autumn Lane,slope,-0.17463840035728226,415
+Fairview,nearest_distance,-0.24697876662303128,155
+Fairview,count_30m,0.0744989394644138,155
+Fairview,canopy_height_0_10,0.2747648794813803,155
+Fairview,canopy_cover_0_10,0.3455548030806422,155
+Fairview,canopy_base_height_0_10,0.09245625892455094,144
+Fairview,ladder_fuel_density_0_10,0.39159659491720494,155
+Fairview,understory_density_0_10,0.358946143385368,155
+Fairview,canopy_height_10_30,0.25730101002281797,155
+Fairview,canopy_cover_10_30,0.2945620111599156,155
+Fairview,canopy_base_height_10_30,0.06948766225887525,146
+Fairview,ladder_fuel_density_10_30,0.3006744639606648,155
+Fairview,understory_density_10_30,0.2506105648307187,155
+Fairview,canopy_height_30_100,0.15717482512706077,155
+Fairview,canopy_cover_30_100,0.1787135974592876,155
+Fairview,canopy_base_height_30_100,0.03347241646224442,155
+Fairview,ladder_fuel_density_30_100,0.19326682200808956,155
+Fairview,understory_density_30_100,0.18511701626076044,155
+Fairview,slope,0.16823595347860223,155

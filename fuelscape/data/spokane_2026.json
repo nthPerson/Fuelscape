@@ -1,0 +1,18 @@
+{
+  "perimeters": "spokane_2026/perimeters.geojson",
+  "buildings": "spokane_2026/buildings.geojson",
+  "lidar": [
+    {
+      "url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/WA_NorthEast_2_B22/ept.json",
+      "year": 2022
+    },
+    {
+      "url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/WA_DNR_3DEP_Processing_1_2019/ept.json",
+      "year": 2019
+    }
+  ],
+  "scene_pre": "S2B_11TMN_20260727_0_L2A",
+  "scene_post": "S2C_11TMN_20260920_0_L2A",
+  "date_pre": "2026-07-27",
+  "date_post": "2026-09-20"
+}

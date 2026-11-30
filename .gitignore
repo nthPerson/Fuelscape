@@ -1,0 +1,48 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Build and packaging files
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# Raw data downloads (large, and they contain street addresses).
+# Leading slash: only the top-level data/ folder, not fuelscape/data/,
+# which ships with the package.
+/data/
+
+# Lidar and Sentinel-2 download cache from run_spokane.py (about 11 GB)
+cache/
+
+# Run outputs (rebuilt by main.py and run_spokane.py)
+output/example/layers/
+output/example/tables/
+output/spokane_2026/
+
+# Course materials and backup copies of slides
+GEOG582_Final_Project_and_Examples_2026.pdf
+docs/fuelscape-proposal-slides(original).pptx
+docs/fuelscape-proposal-slides(mod.pptx
+
+# Office lock files
+~$*
+
+# Node modules (if the slide build script is run with npm)
+node_modules/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*:Zone.Identifier
+.vscode/
+.idea/
+
+# Claude Code local settings
+.claude/settings.local.json

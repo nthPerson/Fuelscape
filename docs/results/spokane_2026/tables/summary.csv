@@ -1,0 +1,22 @@
+comparison,measure,value
+cells,canopy_height weakest correlation,0.029
+cells,canopy_height largest correlation,0.147
+cells,canopy_height same sign in every fire,True
+cells,canopy_cover weakest correlation,0.081
+cells,canopy_cover largest correlation,0.211
+cells,canopy_cover same sign in every fire,True
+cells,canopy_base_height weakest correlation,-0.004
+cells,canopy_base_height largest correlation,0.224
+cells,canopy_base_height same sign in every fire,True
+cells,ladder_fuel_density weakest correlation,0.177
+cells,ladder_fuel_density largest correlation,0.378
+cells,ladder_fuel_density same sign in every fire,True
+cells,understory_density weakest correlation,0.165
+cells,understory_density largest correlation,0.379
+cells,understory_density same sign in every fire,True
+cells,result,mixed
+buildings,spacing mean AUC,0.527
+buildings,fuel mean AUC,0.609
+buildings,fuel_and_spacing mean AUC,0.604
+buildings,fuel_and_spacing minus spacing mean AUC,0.077
+buildings,result,supported

@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "perimeter",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32611" } },
+"features": [
+{ "type": "Feature", "properties": { "attr_IncidentName": "OLD TRAILS", "attr_FireDiscoveryDateTime": 1785610784000, "attr_InitialLongitude": -117.533414, "attr_InitialLatitude": 47.683851 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 462320.0, 5285460.0 ], [ 462320.0, 5285960.0 ], [ 462820.0, 5285960.0 ], [ 462820.0, 5285460.0 ], [ 462320.0, 5285460.0 ] ] ] } }
+]
+}

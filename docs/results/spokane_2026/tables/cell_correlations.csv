@@ -1,0 +1,19 @@
+fire,predictor,correlation,n
+Autumn Lane,canopy_height,0.028569404491227048,57003
+Autumn Lane,canopy_cover,0.0814815050194137,57003
+Autumn Lane,canopy_base_height,-0.1682008050615605,55555
+Autumn Lane,ladder_fuel_density,0.33913622033294977,57003
+Autumn Lane,understory_density,0.3789688174645459,57003
+Autumn Lane,slope,0.10726277525342842,57014
+Fairview,canopy_height,0.14709518213049505,9505
+Fairview,canopy_cover,0.16551212301724852,9505
+Fairview,canopy_base_height,-0.004308961720876701,5348
+Fairview,ladder_fuel_density,0.17741866854057076,9505
+Fairview,understory_density,0.1646596617862762,9505
+Fairview,slope,0.251039276426962,9505
+Old Trails,canopy_height,0.11153198625714691,29298
+Old Trails,canopy_cover,0.21104842705771404,29298
+Old Trails,canopy_base_height,-0.2240923524529164,23164
+Old Trails,ladder_fuel_density,0.37840208834597805,29298
+Old Trails,understory_density,0.36285128074591877,29298
+Old Trails,slope,-0.16553194125869444,29298

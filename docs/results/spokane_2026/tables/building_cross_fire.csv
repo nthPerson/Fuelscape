@@ -1,0 +1,10 @@
+held_out,n_train,n_test,auc,model
+Old Trails,570,995,0.4196659831642564,spacing
+Autumn Lane,1150,415,0.5628811333145699,spacing
+Fairview,1410,155,0.5989654002713706,spacing
+Old Trails,570,995,0.6198827253759263,fuel
+Autumn Lane,1150,415,0.5782437376864621,fuel
+Fairview,1410,155,0.6294097693351425,fuel
+Old Trails,570,995,0.6019362903806029,fuel_and_spacing
+Autumn Lane,1150,415,0.5450089126559715,fuel_and_spacing
+Fairview,1410,155,0.6665535956580733,fuel_and_spacing
